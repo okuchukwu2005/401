@@ -1,0 +1,41 @@
+body {
+    background-color: #f8fff8;          /* very light green-white */
+    color: #2c3e50;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+header {
+    background-color: #198754;          /* Bootstrap success green */
+    color: white;
+    border-radius: 8px;
+}
+
+.card {
+    border: 1px solid #198754;
+    border-radius: 10px;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+}
+
+h1, h5, h6 {
+    color: #0f5132;
+}
+
+canvas {
+    max-height: 420px;
+}
+
+.map-section {
+  padding: 20px;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
